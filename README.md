@@ -143,14 +143,19 @@ repository — the database lives in MySQL, not in the folder.
 
 These were **not** in the files she sent, so they are not in this folder:
 
-- **`css/style.css`** — copy it from her own site folder into `css/`.
-- **`js/main.js`** — copy it from her own site folder into `js/`. (The routes
-  search box and the deliveries accepted-total both depend on it.)
-- **`images/`** — `images/logo-edairy.png`, `images/collection-centre.jpg`,
-  `images/first-cooler.jpg`, `images/collection-lorry.jpg` (referenced by the pages).
-- **`ereteti-lab5.sql`** — download from Google Classroom and import in
-  phpMyAdmin (see Lab 5 Step 1 above). Do not invent it: the 474 delivery rows
-  and the 16 rows for 12 October come from that file, not from this folder.
+- **`css/style.css` and `js/main.js`** — now included in this folder
+  (`css/style.css`, `js/main.js`), copied from Faiza's files on 28 Nov.
+  The routes search box and the deliveries accepted-total both depend on `main.js`.
+- **`images/`** — now included in this folder (`images/logo-edairy.png`,
+  `images/logo.png`, `images/collection-centre.jpg`, `images/first-cooler.jpg`,
+  `images/collection-lorry.jpg`, `images/favicon-edairy.png`), plus
+  `img/favicon.png`, copied from Faiza's files on 28 Nov.
+- **`ereteti-lab5.sql`** — received from Faiza on 28 Nov and verified here:
+  database `ereteti_web`, 6 tables, route 3 (Kiserian, Ngong, Rongai — no
+  Gatundu), farmer 8, milk_delivery 474. For 12 Oct 2026 it has exactly 16
+  rows, Joseph Kamau's morning is rejected (accepted 0), and the accepted
+  total is 70.29 — matching the Lab 5 checklist. Import it in phpMyAdmin
+  (see Lab 5 Step 1 above). It does **not** go in the GitHub repository.
 
 ## What was tested here — and what was not
 
